@@ -1,0 +1,4 @@
+Execucao: 2026-11-05T20:51:07.569209300-03:00[America/Sao_Paulo]
+Java: 21.0.12.1
+Sistema: Windows 11 amd64
+Aquecimentos por cenario: 1; repeticoes medidas: 3
